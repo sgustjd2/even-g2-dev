@@ -26,6 +26,7 @@ TypeScript + Vite + `@evenrealities/even_hub_sdk`를 쓰고, `.ehpk`로 포장�
 
 문제가 생기면 [pitfalls](references/pitfalls.md)부터 본다. 더 찾을 자료는 [resources](references/resources.md)에 있다.
 
+화면 배치와 가독성은 `even-g2-design` 스킬을 따른다.
 올릴 때 필요한 설명, 사용법, 소개글은 `even-g2-publish` 스킬로 만든다.
 
 ## 반드시 지킬 것

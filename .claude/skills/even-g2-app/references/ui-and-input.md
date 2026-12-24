@@ -43,7 +43,7 @@ HTML/CSS가 아니라 좌표로 놓는 상자만 쓴다.
 - pretext 기준 한글 한 글자 폭은 18px
 - **실제 안경에서는 아직 확인하지 않음**
 
-![시뮬레이터 한글 표시](../../../../docs/images/korean-simulator.png)
+![시뮬레이터 한글 표시](../assets/korean-simulator.png)
 
 ## 입력
 

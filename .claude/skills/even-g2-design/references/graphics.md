@@ -53,6 +53,6 @@ await bridge.updateImageRawData(
 )
 ```
 
-![선 그림, 면 그림, 그라데이션 비교](../docs/graphics.png)
+![선 그림, 면 그림, 그라데이션 비교](../assets/graphics.png)
 
 같은 해를 1px 선과 8px 면으로 그린 비교다. 면 그림이 멀리서도 읽힌다.

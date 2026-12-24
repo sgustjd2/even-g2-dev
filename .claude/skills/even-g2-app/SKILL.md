@@ -1,9 +1,25 @@
 ---
 name: even-g2-app
-description: Even Realities G2 안경용 Even Hub 앱을 기획·개발·시험·배포할 때 사용한다. "G2 앱 만들어", "안경 앱", "Even Hub", "evenhub pack/upload", "ehpk", "심사 거절" 같은 요청에 해당한다.
+description: "Use when G2 안경용 Even Hub 앱을 기획·개발·시험·배포할 때('G2 앱 만들어', 'ehpk', '심사 거절'). Do not use for 화면 디자인만 다듬거나 소개글만 쓰는 작업."
+license: MIT
+metadata:
+  author: sgustjd2
+  version: "1.0.0"
+  tags: [even-realities, g2, even-hub, app]
 ---
 
 # Even G2 앱 개발
+
+## Purpose
+
+G2 앱을 아이디어에서 Even Hub 심사까지 순서대로 진행한다.
+
+## Prerequisites
+
+- Node.js와 npm
+- Even Realities 앱 계정(포털 로그인·업로드에 필요)
+- 안경은 없어도 시뮬레이터까지 가능
+
 
 G2 앱은 **폰의 Even 앱 안 WebView에서 도는 웹앱**이다. 안경은 화면과 입력만 담당한다.
 TypeScript + Vite + `@evenrealities/even_hub_sdk`를 쓰고, `.ehpk`로 포장해 배포한다.
@@ -45,6 +61,21 @@ TypeScript + Vite + `@evenrealities/even_hub_sdk`를 쓰고, `.ehpk`로 포장�
 - `evenhub login`(비밀번호 입력), 개발자 포털 로그인
 - `evenhub create`·`upload`·`promote`, 테스터 초대, 심사 제출은 **실행 전에 사용자 승인**을 받는다.
 - 안경을 쓴 화면 확인. 확인하지 않은 것은 확인했다고 하지 않는다.
+
+## 예시
+
+"누르면 할 일이 다음 장으로 넘어가는 G2 앱 만들어 줘" → 템플릿 복사, 구현, 시뮬레이터 캡처 확인, `.ehpk` 포장.
+
+## Troubleshooting
+
+- **SDK 호출이 실패하면** 반환값을 확인하고 콘솔 오류를 읽는다. 같은 시도를 반복하지 말고 [pitfalls](references/pitfalls.md)를 찾는다.
+- **화면이 안 바뀜:** 글이 999바이트를 넘었는지 본다.
+- **빈 화면:** `vite.config.ts`의 `base: './'`를 본다.
+
+## Limitations
+
+- 실제 안경, 업로드, 심사는 이 저장소에서 검증하지 않았다.
+- 버전과 제한값은 2026-12-24 기준이다.
 
 ## 공식 AI 스킬
 

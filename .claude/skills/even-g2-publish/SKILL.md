@@ -1,9 +1,24 @@
 ---
 name: even-g2-publish
-description: 만든 G2 앱의 사용법, Even Hub 등록 문구, 출시 노트, 개인정보 처리방침, 디스코드 소개글을 작성한다. "앱 설명 써 줘", "사용법 정리", "허브에 올릴 글", "디스코드에 올릴 글", "출시 노트" 요청에 사용한다.
+description: "Use when 만든 G2 앱의 사용법, 허브 등록 문구, 출시 노트, 디스코드 소개글이 필요할 때. Do not use for 앱 코드 작성이나 자동 게시."
+license: MIT
+metadata:
+  author: sgustjd2
+  version: "1.0.0"
+  tags: [even-realities, g2, store-listing, discord]
 ---
 
 # G2 앱 소개글 작성
+
+## Purpose
+
+앱 코드를 근거로 게시할 글을 만든다.
+
+## Prerequisites
+
+- `app.json`이 있는 G2 앱 프로젝트
+- Python 3
+
 
 앱 코드를 읽고 `store/` 폴더에 올릴 글을 만든다. 게시는 사람이 한다.
 
@@ -17,6 +32,10 @@ description: 만든 G2 앱의 사용법, Even Hub 등록 문구, 출시 노트, 
 ```bash
 python3 <이 스킬 폴더>/scripts/check.py store/listing.md store/discord.md
 ```
+
+| Script | 하는 일 | 종료 코드 |
+|---|---|---|
+| scripts/check.py | 글자 수 검사 | 통과 0, 실패 1 |
 
 5. 사용자에게 보여 주고 고친 뒤, 올릴 위치를 안내한다.
 
@@ -39,6 +58,20 @@ python3 <이 스킬 폴더>/scripts/check.py store/listing.md store/discord.md
 - 이름에 "Even"을 넣지 않는다. 남의 상표·로고를 쓰지 않는다.
 - 의료 진단, 금융 조언처럼 보이는 표현을 쓰지 않는다.
 - API 키, 내부 서버 주소, 개인 정보를 글과 스크린샷에 넣지 않는다.
+
+## 예시
+
+"허브랑 디스코드에 올릴 글 써 줘" → `store/listing.md`, `store/discord.md` 작성 후 검사 결과를 보여 준다.
+
+## Troubleshooting
+
+- **`확인 필요`가 나옴:** 길이 초과, 빈칸, 남은 `<...>` 자리표시, 이름의 "Even"을 고친다.
+- **`파일을 읽을 수 없음`:** 경로와 `store/` 폴더를 확인한다.
+
+## Limitations
+
+- 글자 수만 검사한다. 내용이 사실인지는 코드와 대조해야 한다.
+- 포털의 실제 입력 칸과 제한은 화면에서 다시 확인한다.
 
 ## 게시
 

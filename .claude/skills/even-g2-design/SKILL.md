@@ -1,9 +1,25 @@
 ---
 name: even-g2-design
-description: G2 안경 화면을 오래 써도 덜 피로하고 시야를 가리지 않게 디자인한다. "눈 피로", "UX", "가독성", "가시성", "화면 디자인", "눈에 잘 띄게", "시야 방해", "글자가 안 보여" 요청이나 G2 앱 화면을 새로 만들거나 고칠 때 사용한다.
+description: "Use when G2 앱 화면을 만들거나 고칠 때('눈 피로', '가독성', '화면 디자인', '그림'). 피로와 시야 방해를 줄인다. Do not use for 웹·모바일 앱 디자인."
+license: MIT
+metadata:
+  author: sgustjd2
+  version: "1.0.0"
+  tags: [even-realities, g2, ui, ux, accessibility]
 ---
 
 # G2 화면 디자인
+
+## Purpose
+
+오래 착용해도 덜 피로하고 한눈에 읽히는 G2 화면을 만든다.
+
+## Prerequisites
+
+- SDK 0.0.14 이상(`textColor`)
+- 확인용 시뮬레이터, `ffmpeg`
+- 폭 계산용 `@evenrealities/pretext`
+
 
 G2 화면은 **현실 위에 겹쳐 보이는 녹색 빛**이다. 검은 곳은 투명하고, 밝은 곳만 시야를 가린다.
 목표는 **한눈에 읽고, 다시 앞을 보는 것**이다.
@@ -51,6 +67,16 @@ const body = new TextContainerProperty({
 - 폭은 `@evenrealities/pretext`의 `getTextWidth`로 재고, 넘치면 `…`로 자른다.
 - 글 제한은 바이트 기준이다(글 상자 999바이트, 한글 333자).
 - 이모지와 `░▒▓`는 쓰지 않는다. 새 기호는 시뮬레이터에서 먼저 확인한다.
+
+## Troubleshooting
+
+- **스크롤 막대가 생김:** 글이 상자보다 길다. 높이를 `줄 수×27+8`로 맞춘다.
+- **그림이 안 보임:** `updateImageRawData` 결과를 확인한다. 실패하면 크기(288×144 이하)와 전송 순서를 본다.
+- **기호가 사라짐:** 안경 글꼴에 없다. 다른 기호로 바꾼다.
+
+## Limitations
+
+- 위치, 여백, 숨김 시간은 시뮬레이터 값이거나 시작값이며 실제 착용으로 검증하지 않았다.
 
 ## 아이콘
 

@@ -8,8 +8,16 @@ LIMITS = {"name": 20, "tagline": 50, "description": 2000, "changelog": 500,
 
 bad = False
 for path in sys.argv[1:]:
-    with open(path, encoding="utf-8") as f:
-        parts = re.split(r"^## (.+)$", f.read(), flags=re.M)[1:]
+    try:
+        with open(path, encoding="utf-8") as f:
+            parts = re.split(r"^## (.+)$", f.read(), flags=re.M)[1:]
+    except (OSError, UnicodeDecodeError) as error:
+        print(f"파일을 읽을 수 없음\t{path}\t{error}")
+        bad = True
+        continue
+    if not any(title.split()[0] in LIMITS for title in parts[::2]):
+        print(f"확인 필요\t{path}\t검사할 '## 항목'이 없음")
+        bad = True
     for title, body in zip(parts[::2], parts[1::2]):
         key, text = title.split()[0], body.strip()
         if key not in LIMITS:

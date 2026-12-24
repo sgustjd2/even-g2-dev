@@ -22,23 +22,17 @@ G2 화면은 **현실 위에 겹쳐 보이는 녹색 빛**이다. 검은 곳은 
 
 ## 화면 배치
 
-| 용도 | y | 높이 | 줄 수 |
-|---|---|---|---|
-| 흘끗 보기 | 222 | 66 | 2 |
-| 목록 | 150 | 132 | 4 |
-| 알림 | 0 | 66 | 2 |
-| 읽기 | 0 | 288 | 10 |
-
-한 줄은 27px이다. 배치 예시:
+위치·여백 값은 [layout](references/layout.md), 그림은 [graphics](references/graphics.md)를 읽는다.
+상자 높이는 `줄 수×27+8`이고, 넘치면 스크롤 막대가 생기며 글이 잘린다.
 
 ```ts
 const title = new TextContainerProperty({
-  xPosition: 0, yPosition: 150, width: 576, height: 36, paddingLength: 4,
+  xPosition: 0, yPosition: 150, width: 576, height: 35, paddingLength: 4,
   containerID: 1, containerName: 'title', content: '할 일 1/4',
   textColor: 2, isEventCapture: 0,
 })
 const body = new TextContainerProperty({
-  xPosition: 0, yPosition: 186, width: 576, height: 96, paddingLength: 4,
+  xPosition: 0, yPosition: 193, width: 576, height: 89, paddingLength: 4,
   containerID: 2, containerName: 'body', content: items,
   textColor: 4, isEventCapture: 1,
 })

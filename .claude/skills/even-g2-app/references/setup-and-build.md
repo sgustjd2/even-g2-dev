@@ -61,6 +61,16 @@ npm install -D @evenrealities/evenhub-cli@latest @evenrealities/evenhub-simulato
 
 ## 빌드와 포장
 
+먼저 `vite.config.ts`에 상대 경로를 지정한다. 템플릿에는 빠져 있다.
+
+```ts
+export default defineConfig({
+  base: './',
+  server: { host: true, port: 5173 },
+  build: { target: 'esnext' },
+})
+```
+
 ```bash
 npm run build
 ```

@@ -22,6 +22,7 @@
 | 한국어 | 한국어 대화 |
 
 운영진이 일·월요일에 AMA를 연다고 안내했다.
+even-hub-projects에는 OpenClaw·Hermes 에이전트용 G2 클라이언트(OcuClaw)도 올라와 있다.
 
 ## 참고 저장소
 

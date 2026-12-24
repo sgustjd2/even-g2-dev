@@ -22,7 +22,10 @@ git clone https://github.com/sgustjd2/even-g2-dev.git && cd even-g2-dev && claud
 ```
 
 Claude에게 **"G2 앱 만들어 줘"** 라고 말하면 스킬이 적용됩니다.
-모든 프로젝트에서 쓰려면 스킬 폴더를 `~/.claude/skills/`로 복사합니다.
+모든 프로젝트에서 쓰려면 `.claude/skills/` 안의 폴더 두 개를 `~/.claude/skills/`로 복사합니다.
+
+앱을 만든 뒤 **"허브랑 디스코드에 올릴 글 써 줘"** 라고 하면
+사용법, 등록 문구, 소개글을 만들고 글자 수를 검사합니다.
 
 ## 개발에서 배포까지
 
@@ -44,12 +47,14 @@ Claude에게 **"G2 앱 만들어 줘"** 라고 말하면 스킬이 적용됩니�
 | [시험과 배포][ship] | 배포 명령, 점검표 |
 | [막히는 곳][pit] | 실제 사례 |
 | [자료 모음][res] | 링크, 디스코드 |
+| [소개글 작성][pub] | 허브, 디스코드 |
 
 [setup]: .claude/skills/even-g2-app/references/setup-and-build.md
 [ui]: .claude/skills/even-g2-app/references/ui-and-input.md
 [ship]: .claude/skills/even-g2-app/references/test-and-release.md
 [pit]: .claude/skills/even-g2-app/references/pitfalls.md
 [res]: .claude/skills/even-g2-app/references/resources.md
+[pub]: .claude/skills/even-g2-publish/SKILL.md
 
 ## 먼저 알아둘 다섯 가지
 

@@ -65,6 +65,8 @@ python3 <이 스킬 폴더>/scripts/check.py store/listing.md store/discord.md
 
 ## Troubleshooting
 
+Error handling: 실패하면 결과값과 오류 메시지를 먼저 확인한다.
+
 - **`확인 필요`가 나옴:** 길이 초과, 빈칸, 남은 `<...>` 자리표시, 이름의 "Even"을 고친다.
 - **`파일을 읽을 수 없음`:** 경로와 `store/` 폴더를 확인한다.
 

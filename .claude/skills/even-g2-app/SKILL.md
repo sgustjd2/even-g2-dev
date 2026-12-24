@@ -66,7 +66,13 @@ TypeScript + Vite + `@evenrealities/even_hub_sdk`를 쓰고, `.ehpk`로 포장�
 
 "누르면 할 일이 다음 장으로 넘어가는 G2 앱 만들어 줘" → 템플릿 복사, 구현, 시뮬레이터 캡처 확인, `.ehpk` 포장.
 
+```bash
+npm run build && npx evenhub pack app.json dist --sdk-ver 0.0.16 -o myapp.ehpk
+```
+
 ## Troubleshooting
+
+Error handling: 실패하면 결과값과 오류 메시지를 먼저 확인한다.
 
 - **SDK 호출이 실패하면** 반환값을 확인하고 콘솔 오류를 읽는다. 같은 시도를 반복하지 말고 [pitfalls](references/pitfalls.md)를 찾는다.
 - **화면이 안 바뀜:** 글이 999바이트를 넘었는지 본다.

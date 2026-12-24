@@ -70,6 +70,8 @@ const body = new TextContainerProperty({
 
 ## Troubleshooting
 
+Error handling: 실패하면 결과값과 오류 메시지를 먼저 확인한다.
+
 - **스크롤 막대가 생김:** 글이 상자보다 길다. 높이를 `줄 수×27+8`로 맞춘다.
 - **그림이 안 보임:** `updateImageRawData` 결과를 확인한다. 실패하면 크기(288×144 이하)와 전송 순서를 본다.
 - **기호가 사라짐:** 안경 글꼴에 없다. 다른 기호로 바꾼다.
